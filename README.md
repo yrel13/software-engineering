@@ -1,1 +1,1 @@
-This is where I will be putting my projects and code snippets as I progress.
+This is where I will be putting my notes, code snippets and projects as I progress.
